@@ -34,7 +34,7 @@ jobs:
         run: composer install --prefer-dist --no-progress --no-suggest
 
       - name: Run php-unittest
-        run: php vendor/bin/phpunit
+        run: php vendor/bin/phpunit --no-coverage
 
   coverage:
     name: PHPUnit with Code Coverage

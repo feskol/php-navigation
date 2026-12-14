@@ -11,5 +11,6 @@ updates:
       interval: "weekly"
   - package-ecosystem: "composer"
     directory: "/"
+    versioning-strategy: widen
     schedule:
       interval: "weekly"
